@@ -15,7 +15,7 @@ function Login() {
     }
 
     try {
-      const res = await axios.post("https://task-manager-backend-w5ke.onrender.com/api/auth/login"
+      const res = await axios.post("https://task-manager-backend-w5ke.onrender.com/api/auth/login",
         { email, password },
         { withCredentials: true }
       );
